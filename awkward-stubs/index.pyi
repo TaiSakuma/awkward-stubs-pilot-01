@@ -1,0 +1,13 @@
+from typing import Any
+
+class Index8:
+    def __init__(self, data: Any) -> None: ...
+
+class Index32:
+    def __init__(self, data: Any) -> None: ...
+
+class IndexU32:
+    def __init__(self, data: Any) -> None: ...
+
+class Index64:
+    def __init__(self, data: Any) -> None: ...
